@@ -1,0 +1,15 @@
+,Missing_Values,count,mean,std,min,25%,50%,75%,max
+Agent_ID,0,,,,,,,,
+Assigned_Date,0,,,,,,,,
+Category,0,,,,,,,,
+Created_Date,0,,,,,,,,
+Customer_ID,0,,,,,,,,
+Escalated,0,,,,,,,,
+Priority,0,,,,,,,,
+Product_Type,0,,,,,,,,
+Region,0,,,,,,,,
+Resolution_Hours,0,10000.0,147.301,69.79700108984707,5.0,88.0,147.0,207.0,288.0
+Resolved_Date,0,,,,,,,,
+SLA_Breach,0,,,,,,,,
+Satisfaction_Score,0,10000.0,2.9907,1.413227947403791,1.0,2.0,3.0,4.0,5.0
+Ticket_ID,0,,,,,,,,
